@@ -1,0 +1,32 @@
+{
+  "output": [
+    {
+      "document_type": "Oferta_de_Venta",
+      "currency": "MXN",
+      "line_items": [
+        {
+          "sku": "ALFSTC-013-320100",
+          "qty": 20
+        },
+        {
+          "sku": "RLMCLC-0909-320100",
+          "qty": 5
+        },
+        {
+          "sku": "RVMICS-1A-137050",
+          "qty": 5
+        }
+      ]
+    },
+    {
+      "document_type": "Oferta_de_Venta",
+      "currency": "MXN",
+      "line_items": []
+    },
+    {
+      "document_type": "Oferta_de_Venta",
+      "currency": "MXN",
+      "line_items": []
+    }
+  ]
+}

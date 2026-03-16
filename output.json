@@ -1,0 +1,89 @@
+{
+  "results": [
+    {
+      "conversation_index": 0,
+      "output": {
+        "document_type": "Oferta_de_Venta",
+        "currency": "MXN",
+        "line_items": [
+          {
+            "sku": "ALFSTC-013-320100",
+            "qty": 20
+          },
+          {
+            "sku": "RLMCLC-0909-320100",
+            "qty": 5
+          },
+          {
+            "sku": "RVMICS-1A-137050",
+            "qty": 5
+          }
+        ]
+      },
+      "expected": {
+        "document_type": "Oferta_de_Venta",
+        "currency": "MXN",
+        "line_items": [
+          {
+            "sku": "ALFSTC-013-320100",
+            "qty": 20
+          },
+          {
+            "sku": "RLMCLC-0909-320100",
+            "qty": 5
+          },
+          {
+            "sku": "RVMICS-1A-137050",
+            "qty": 5
+          }
+        ]
+      }
+    },
+    {
+      "conversation_index": 1,
+      "output": {
+        "document_type": "Oferta_de_Venta",
+        "currency": "MXN",
+        "line_items": [
+          {
+            "sku": "ALFSTC-013-320100",
+            "qty": 3
+          }
+        ]
+      },
+      "expected": {
+        "document_type": "Oferta_de_Venta",
+        "currency": "MXN",
+        "line_items": [
+          {
+            "sku": "ALFSTC-013-320100",
+            "qty": 3
+          }
+        ]
+      }
+    },
+    {
+      "conversation_index": 2,
+      "output": {
+        "document_type": "Oferta_de_Venta",
+        "currency": "MXN",
+        "line_items": [
+          {
+            "sku": "RLMCLC-0909-320100",
+            "qty": 2
+          }
+        ]
+      },
+      "expected": {
+        "document_type": "Oferta_de_Venta",
+        "currency": "MXN",
+        "line_items": [
+          {
+            "sku": "RLMCLC-0909-320100",
+            "qty": 2
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+Phase 2 run: pdf_path=bank_Comprobante_proof_payment(pic).pdf, location=CDMX
+
+Pipeline output:
+{
+  "document_type": "Orden_de_Venta_Update",
+  "status": "PAGADO",
+  "payment_verified": true,
+  "internal_comments": "PAGADO / CDMX"
+}
+
+LLM log from PaymentProofPipeline:
+  (LLM not called inside PaymentProofPipeline)
+
+[Force LLM] Direct PaymentReceiptLLM raw result:
+{
+  "is_receipt": true,
+  "amount": 13406.1,
+  "currency": "MXN",
+  "confidence": 0.98,
+  "reasoning": "The document is titled 'COMPROBANTE' and 'Resultado del traspaso', confirming it is a transfer receipt. The amount is clearly labeled as 'Importe' with the value '13,406.1'."
+}
+
+[Force LLM] LLM-derived Orden_de_Venta_Update payload:
+{
+  "document_type": "Orden_de_Venta_Update",
+  "status": "PAGADO",
+  "payment_verified": true,
+  "internal_comments": "PAGADO / CDMX"
+}
+
+[Force LLM] Debug log:
+    Payment LLM (Gemini vision) called for PDF/image
+    Payment LLM tokens: 392 in, 100 out

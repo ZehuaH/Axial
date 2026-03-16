@@ -1,0 +1,81 @@
+{
+  "conversations": [
+    {
+      "customer_id": "C-10029",
+      "customer_name": "Alice - ACME INDUSTRIAL",
+      "conversation_history": [
+        {
+          "direction": "inbound",
+          "timestamp": "2026-02-10T09:43:00Z",
+          "text": "Hola buenos dias, me ayudas a cotizar 20 rollos lona 3.20 x 100 m., 5 rollos de mesh de 3.20 x 100 m. y si cuentas con microperforado de 1.37 y 1.50 m."
+        },
+        {
+          "direction": "outbound",
+          "timestamp": "2026-02-10T09:45:00Z",
+          "text": "Hola buen día. Si. Cuantas piezas de microperforado"
+        },
+        {
+          "direction": "outbound",
+          "timestamp": "2026-02-10T09:45:30Z",
+          "text": "De momento sería de 1.37x50"
+        },
+        {
+          "direction": "inbound",
+          "timestamp": "2026-02-10T09:46:00Z",
+          "text": "Necesitamos 5 rollos"
+        }
+      ]
+    },
+    {
+      "customer_id": "C-LLM-01",
+      "customer_name": "Test - Outdoor Ads",
+      "conversation_history": [
+        {
+          "direction": "inbound",
+          "timestamp": "2026-02-10T09:00:00Z",
+          "text": "Bonjour, j'ai besoin de 3 bâches pour un panneau d'affichage sur l'autoroute, quelque chose de résistant au soleil"
+        }
+      ]
+    },
+    {
+      "customer_id": "C-LLM-03",
+      "customer_name": "Test - Building Wrap",
+      "conversation_history": [
+        {
+          "direction": "inbound",
+          "timestamp": "2026-02-10T11:00:00Z",
+          "text": "你好，我们正在翻新一栋10层楼，需要2块喷绘布覆盖外墙做广告。那边风很大，你推荐什么材料？"
+        }
+      ]
+    }
+  ],
+  "expected_outputs": [
+    {
+      "document_type": "Oferta_de_Venta",
+      "currency": "MXN",
+      "line_items": [
+        {"sku": "ALFSTC-013-320100", "qty": 20},
+        {"sku": "RLMCLC-0909-320100", "qty": 5},
+        {"sku": "RVMICS-1A-137050", "qty": 5}
+      ]
+    },
+    {
+      "document_type": "Oferta_de_Venta",
+      "currency": "MXN",
+      "line_items": [
+        {"sku": "ALFSTC-013-320100", "qty": 3}
+      ]
+    },
+    {
+      "document_type": "Oferta_de_Venta",
+      "currency": "MXN",
+      "line_items": [
+        {"sku": "RLMCLC-0909-320100", "qty": 2}
+      ]
+    }
+  ],
+  "llm_test_cases": [
+    {"name": "Outdoor billboard", "conversation_index": 1},
+    {"name": "Windy building facade", "conversation_index": 2}
+  ]
+}

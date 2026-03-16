@@ -1,0 +1,26 @@
+{
+  "description": "Mapping between SAMPLE_CONVERSATION.conversation_history messages and EXPECTED_OUTPUT.line_items as defined in test_phase1.py.",
+  "sample_reference": {
+    "sample_conversation_var": "SAMPLE_CONVERSATION",
+    "expected_output_var": "EXPECTED_OUTPUT",
+    "file": "test_phase1.py"
+  },
+  "mappings": [
+    {
+      "conversation_history_indices": [0],
+      "expected_line_item_indices": [0],
+      "comment": "SAMPLE_CONVERSATION['conversation_history'][0] -> EXPECTED_OUTPUT['line_items'][0]\nCustomer asks for '20 rollos lona 3.20 x 100 m' which maps to ALFSTC-013-320100 x20."
+    },
+    {
+      "conversation_history_indices": [0],
+      "expected_line_item_indices": [1],
+      "comment": "SAMPLE_CONVERSATION['conversation_history'][0] -> EXPECTED_OUTPUT['line_items'][1]\nSame first message also includes '5 rollos de mesh de 3.20 x 100 m' which maps to RLMCLC-0909-320100 x5."
+    },
+    {
+      "conversation_history_indices": [2, 3],
+      "expected_line_item_indices": [2],
+      "comment": "SAMPLE_CONVERSATION['conversation_history'][2] and [3] together -> EXPECTED_OUTPUT['line_items'][2]\nOutbound message at index 2 sets dimensions '1.37x50', inbound at index 3 adds 'Necesitamos 5 rollos', combined into RVMICS-1A-137050 x5."
+    }
+  ]
+}
+

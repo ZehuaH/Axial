@@ -1,0 +1,12 @@
+rapidfuzz>=3.6.0
+pydantic>=2.0.0
+click>=8.0.0
+pymupdf>=1.24.0
+
+# Optional: OCR for Phase 2 image_base64 payment receipts
+# pip install Pillow pytesseract   # Also install Tesseract: https://github.com/tesseract-ocr/tesseract
+
+# Optional: LLM fallback support (install one)
+# pip install google-genai    # For Gemini (recommended, free tier available)
+# pip install openai          # For OpenAI GPT
+# pip install anthropic       # For Anthropic Claude
